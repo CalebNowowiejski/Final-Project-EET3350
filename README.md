@@ -16,7 +16,7 @@ View [ProductDefinition.pdf](https://github.com/CalebNowowiejski/Final-Project-E
 
 **Github:** [Final-Project-EET3350](https://github.com/CalebNowowiejski/Final-Project-EET3350/tree/main)
 
-**Wokwi:** [Wokwi](https://wokwi.com/projects/new/esp32-s2)
+**Wokwi:** [Wokwi](https://wokwi.com/projects/482147871838309377)
 
 ## Chosen Project and Minimum Viable Product
 
