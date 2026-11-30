@@ -56,3 +56,5 @@ For the C programming, the microprocessor will communicate with the sensors to r
 ## Schedule and Progress Checklist
 11/23/26 | We updated the AI image and gave a description. We also created the block diagram and began to plan our C programming.
 A week from today, during our next meeting, we will begin to write and test our C programming.
+
+11/30/26 | We started the C Programming, focusing on the water level sensor and the corresponding LED. All that remains is the moisture sensor, water pump, battery plug, and synchronising the water level to the water pump.
